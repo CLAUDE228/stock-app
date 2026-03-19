@@ -1,0 +1,35 @@
+# Ignore temp files from conversations
+temp_test.txt
+test.html
+tmp-*.ps1
+tmp-*.js
+
+# Frontend (Vue.js)
+stock-app-frontend/node_modules/
+stock-app-frontend/dist/
+stock-app-frontend/.env.local
+stock-app-frontend/.env.*.local
+stock-app-frontend/npm-debug.log*
+stock-app-frontend/yarn-debug.log*
+stock-app-frontend/yarn-error.log*
+stock-app-frontend/.DS_Store
+
+# Backend (Laravel)
+stock-app-backend/vendor/
+stock-app-backend/.env
+stock-app-backend/storage/*.key
+stock-app-backend/storage/framework/cache/data/*
+stock-app-backend/storage/framework/sessions/*
+stock-app-backend/storage/framework/testing/*
+stock-app-backend/storage/framework/views/*
+stock-app-backend/storage/logs/*
+stock-app-backend/public/build/
+stock-app-backend/public/hot
+stock-app-backend/public/storage
+stock-app-backend/phpunit.result.cache
+
+# General
+.vscode/
+.idea/
+*.log
+.DS_Store
